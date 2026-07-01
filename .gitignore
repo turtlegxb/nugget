@@ -1,0 +1,16 @@
+.env
+*.env
+!.env.example
+!*.env.example
+.venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+tokens/
+logs/
+*.log
+
+# Generated market data, research outputs, paper/live runs, and local caches.
+data/

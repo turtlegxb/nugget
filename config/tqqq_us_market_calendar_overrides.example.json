@@ -1,0 +1,11 @@
+{
+  "closed": {
+    "2099-01-02": "example_special_market_closure"
+  },
+  "early_close": {
+    "2099-07-02": "example_special_early_close"
+  },
+  "open": {
+    "2099-12-26": "example_special_open_override"
+  }
+}
